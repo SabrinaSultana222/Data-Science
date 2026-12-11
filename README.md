@@ -181,11 +181,3 @@ df = pd.read_csv("../data/flood.csv")
 | Sudipta Goswami | BRAC University |
 | Shahriar | BRAC University |
 | Sabrina Sultana | BRAC University |
-
-## Report
-
-The full write-up (literature review, methodology, results, and references) is in [`report/Flood_Prediction_Report.pdf`](report/Flood_Prediction_Report.pdf).
-
-## License
-
-This project was developed for academic purposes. Add a license of your choice (for example MIT) if you want others to reuse the code.
